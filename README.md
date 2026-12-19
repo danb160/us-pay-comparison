@@ -9,18 +9,15 @@ An ethical analysis of the pay differences between men and women across the 50 U
 ## Data
 
 - **Source:** U.S. Census Bureau, American Community Survey (ACS) 1 year Public Use Microdata Sample (PUMS), downloaded from [https://data.census.gov](https://data.census.gov/) using the [Microdata Access Tool (MDAT)](https://data.census.gov/mdat).
-- **Use and citation** As a work of the U.S.Government, Census Bureau data is not protected by U.S. copyright [17 U.S.C. § 105](https://uscode.house.gov/us/usc/t17/s105/). It is cited in line with the [Census Bureau citation policy](https://census.gov/about/policies/citation.html). The Census Bureau is the source of the original data, though all calculations, opinions and conclusions are my own. This project is not affiliated or endorsed by the U.S Census Bureau. This project has been produced as part of a [Code Institute](https://codeinstitute.net/) assessment. 
-
+- **Use and citation** As a work of the U.S.Government, Census Bureau data is not protected by U.S. copyright [17 U.S.C. § 105](https://uscode.house.gov/us/usc/t17/s105/). It is cited in line with the [Census Bureau citation policy](https://census.gov/about/policies/citation.html). The Census Bureau is the source of the original data, though all calculations, opinions and conclusions are my own. This project is not affiliated or endorsed by the U.S Census Bureau. This project has been produced as part of a [Code Institute](https://codeinstitute.net/) assessment.
 
 ## Context
 
 Pay differences for men and women are widely documented across the world, and America is no different. This project is to investigate how those differences vary across the 50 states of America and the District of Columbia, across common jobs, between 2021 and 2024.
 
-
 ## Who it is for
 
-A national careers advice and jobs service is deciding whether to invest time and money into specific states to encorage men or women into certain job roles. The same tool can be used by careers advisers in each of the individual states to see if pay differs between men and women, compared to other states over time. 
-
+A national careers advice and jobs service is deciding whether to invest time and money into specific states to encorage men or women into certain job roles. The same tool can be used by careers advisers in each of the individual states to see if pay differs between men and women, compared to other states over time.
 
 ## Key ethical questions
 
@@ -31,7 +28,6 @@ These questions we will explore through this project and look to answer them at 
 - (C) How can pay be made more transparent to expose any disparities without violating anyone's privacy or 'naming and shaming' employers?
 - (D) Does the data defining [sex](https://www.census.gov/glossary/?term=Sex) as male or female only, not [gender](https://www.census.gov/glossary/?term=Gender) identity limit what it can be fairly used for?
 
-
 ## Key questions and hypothesis
 
 1. Does average pay for men and women differ in each state - if so by how much?
@@ -41,9 +37,9 @@ These questions we will explore through this project and look to answer them at 
 5. How has the pay difference changed from 2021 to 2024 and can average pay be predicted from sex, state, job and year?
 
 **Hypothesis**
+
 - ***H0:*** This is no statistically significant difference between men's and women's average pay in the same job and state.
 - ***H1:*** This is a statistically significan difference between men's and women's average pay in the same job and state.
-
 
 ## Project plan
 
@@ -59,6 +55,7 @@ These questions we will explore through this project and look to answer them at 
 10. Fixes and project submit.
 
 **Maintenance, update and evaluation**
+
 - When the U.S. Census Bureau releases a new year of data, it could be downloaded with the same filters. Then we can re-run the notebooks, to allow for further analysis and updated conclusions.
 - Re-deploy the Heroku dashboard after any update and ensure that the live app still works.
 - Review the answers to the key questions, and the hypothesis and compare them against the current results. We should also review and update limitations.
@@ -71,28 +68,21 @@ us-pay-comparison/
 │ ├── raw                 8 MDAT exports from United States Census Bureau
 │ └── clean               Cleaned data from 01_ETL
 ├── jupyter_notebooks/    ETL, EDA, statistics and modelling
+│ ├── 01_etl.ipynb        Extract, Transform & Load data
 ├── app.py                Streamlit dashboard
-└── requirements.txt      Python packages required to run this project               
+└── requirements.txt      Python packages required to run this project
 ```
-
 
 ## Tools and technologies used in this project
 
 - **Tools:**
-
 - **AI use:**
-
-
-
 
 ## Answers to key questions
 
-
 ## Challenges and how I overcame them
 
-
 ## Project reflection
-
 
 ## Credits and research used for this project
 
@@ -102,9 +92,10 @@ us-pay-comparison/
 <br>
 <br>
 
+---
 
 ---
----
+
 ---
 
 ## How to use this repo
