@@ -8,7 +8,7 @@ An ethical analysis of the pay differences between men and women across the 50 U
 
 ## Data
 
-- **Source:** U.S. Census Bureau, American Community Survey (ACS) 1 year Public Use Microdata Sample (PUMS), downloaded from [data.census.gov](https://data.census.gov/) using the Microdata Access Tool (MDAT)
+- **Source:** U.S. Census Bureau, American Community Survey (ACS) 1 year Public Use Microdata Sample (PUMS), downloaded from [data.census.gov](https://data.census.gov/) using the [Microdata Access Tool (MDAT)](data.census.gov/mdat).
 - **Use and citation** As a work of the U.S.Government, Census Bureau data is not protected by U.S. copyright [17 U.S.C. § 105](https://uscode.house.gov/us/usc/t17/s105/). It is cited in line with the [Census Bureau citation policy](https://census.gov/about/policies/citation.html). The Census Bureau is the source of the original data, though all calculations, opinions and conclusions are my own. This project is not affiliated or endorsed by the U.S Census Bureau. This project has been produced as part of a [Code Institute](https://codeinstitute.net/) assessment. 
 
 
