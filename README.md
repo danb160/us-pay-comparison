@@ -88,6 +88,11 @@ us-pay-comparison/
 ## Answers to key questions
 
 
+## Challenges and how I overcame them
+
+
+## Project reflection
+
 
 ## Credits and research used for this project
 
