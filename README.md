@@ -1,6 +1,6 @@
 # 50 States, 50 Jobs: U.S. Pay Comparison by Sex
 
-An ethical analysis of the pay differences between men and women across the 50 U.S states and the District of Columbia, using U.S Census Bureau data (2021 to 2024).
+An ethical analysis of the pay differences between men and women across the 50 U.S states and the District of Columbia (DC), using U.S Census Bureau data (2021 to 2024).
 
 ## Live dashboard: [50 States, 50 Jobs: U.S. Pay Comparison by Sex](https://us-pay-comparison-f10666d4b9bc.herokuapp.com/)
 
