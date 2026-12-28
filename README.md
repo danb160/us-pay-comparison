@@ -80,6 +80,11 @@ us-pay-comparison/
 
 ## Answers to key questions
 
+
+## Limitations
+- **Catch-all job groups:** in `01_etl.ipynb` we find that some job titles such as 'Other Managers' group multiple jobs together. This means that a pay difference between men and women within them may come from men and women in different jobs within that group, not from differing pay for the same job. 
+We kept these rows, though they have been flagged using a 'catch_all' column.
+
 ## Challenges and how I overcame them
 
 ## Project reflection
