@@ -96,7 +96,10 @@ us-pay-comparison/
 
 ## Credits and research used for this project
 
-([Bureau of Labor Statistics - Consumer Price Index Database](https://www.bls.gov/cpi/data.htm)) - Consumer Price Index - CPI annual figures (and screenshot at `01_etl.ipynb`). U.S. city average, All items - CUUR0000SA0 - Date: 28/12/2026.
+([Bureau of Labor Statistics - Consumer Price Index Database](https://www.bls.gov/cpi/data.htm)) - U.S. city average, All items - CUUR0000SA0 - Date: 28/12/2026. Consumer Price Index - CPI annual figures and screenshot, used in `01_etl.ipynb`
+
+
+[U.S. Census Bureau: AMERICAN COMMUNITY SURVEY 2024 1-YEAR - PUMS User Guide and Overview](https://www2.census.gov/programs-surveys/acs/tech_docs/pums/2024ACS_PUMS_User_Guide.pdf) - Used for research and to check PUMS data being only a sample of roughly 1% information of the United States population. Used for low worker count flag in `01_etl.ipynb`.
 
 <br>
 <br>
