@@ -91,6 +91,8 @@ We kept these rows, though they have been flagged using a 'catch_all' column.
 
 ## Credits and research used for this project
 
+([Bureau of Labor Statistics - Consumer Price Index Database](https://www.bls.gov/cpi/data.htm)) - Consumer Price Index - CPI annual figures (and screenshot at `01_etl.ipynb`). U.S. city average, All items - CUUR0000SA0 - Date: 28/12/2026.
+
 <br>
 <br>
 <br>
