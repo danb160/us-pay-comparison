@@ -66,9 +66,10 @@ These questions we will explore through this project and look to answer them at 
 us-pay-comparison/
 ├── data/
 │ ├── raw                 8 MDAT exports from United States Census Bureau
-│ └── clean               Cleaned data from 01_ETL
+│ └── clean               Cleaned data from 01_ETL: `pay_cleaned.csv`
 ├── jupyter_notebooks/    ETL, EDA, statistics and modelling
 │ ├── 01_etl.ipynb        Extract, Transform & Load data
+│ ├── 02_eda.ipynb        Exploratory Data Analysis
 ├── app.py                Streamlit dashboard
 └── requirements.txt      Python packages required to run this project
 ```
