@@ -94,6 +94,8 @@ us-pay-comparison/
 
 - **Analyse full-time, full-year workers** With everyone included, women's average pay in 2024 is 71.8% of men's across all 50 jobs together. Part of that difference is from hours and weeks worked, a bigger share of women work part-time (26.8% of women and 17.0% of men) and part-year (21.0% of women and 18.0% of men). The reason we will do this is for fairness - even though the number of overall workers that we are not including is a relatively high percentage, a fair comparison is more important than including every worker.
 
+- **All 50 jobs together** State and national averages add all 50 jobs together, so they reflect the different jobs that men and women do in each state, it does not tell us why pay differs or unequal pay for the same job.
+
 
 
 ## Challenges and how I overcame them
