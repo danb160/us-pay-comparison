@@ -109,6 +109,9 @@ us-pay-comparison/
 
 [U.S. Census Bureau: AMERICAN COMMUNITY SURVEY 2024 1-YEAR - PUMS User Guide and Overview](https://www2.census.gov/programs-surveys/acs/tech_docs/pums/2024ACS_PUMS_User_Guide.pdf) - Used for research and to check PUMS data being only a sample of roughly 1% information of the United States population. Used for low worker count flag in `01_etl.ipynb`.
 
+
+[U.S. Census Bureau](https://www.census.gov/library/reference/code-lists/ansi/ansi-codes-for-states.html#accordion-455dd4b1cd-item-2c5946f1b7). - Used to reference state codes required for heatmap in `02_eda.ipynb` and dashboard.
+
 <br>
 <br>
 <br>
