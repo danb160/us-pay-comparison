@@ -79,6 +79,9 @@ us-pay-comparison/
 - **Tools:**
 - **AI use:**
 
+**Charts:** I discussed ways to speed up the project with Claude to meet the project deadline. AI Claude suggested building the charts once in Plotly, so the code could be reused in both the notebook and the dashboard. However, interactive Plotly charts do not show in notebooks on GitHub. First, I considered saving the images to the README, but decided against as it would look messy and mean going between the notebook and README for each chart. The next option was to make the charts static in the notebook `02_eda.ipynb` and interactive in the dashboard. Claude suggested using the `kaleido` package to do this. A test chart was added to test (which rendered), this was then removed to continue with the notebook.
+
+
 ## Answers to key questions
 
 
