@@ -96,6 +96,8 @@ us-pay-comparison/
 
 - **All 50 jobs together** Only the 50 most common jobs (out of 529) are included. State and national averages add all 50 jobs together, so they reflect the different jobs that men and women do in each state, it does not tell us why pay differs or unequal pay for the same job.
 
+- **Biggest and smallest state differences** PUMS data only covers around 1% of people, as we learnt from `01_etl.ipynb`, so when two states are very close (such as Hawaii and D.C. - `02_eda.ipynb`), we can not be certain which has the smaller difference, so our results are simply a guide.
+
 
 
 ## Challenges and how I overcame them
