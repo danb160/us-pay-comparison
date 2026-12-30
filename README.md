@@ -92,6 +92,8 @@ us-pay-comparison/
 - **45.3% of rows have under 1,000 weighted workers** Due to PUMS data being only a sample of roughly 1% information of the United States population. A row with under 1,000 weighted workers is based on a small number of survey responses, so its average wage is less reliable. The most affected state is Wyoming (82.3%), and the least affected is California (6.3%).
    - We kept these rows and have flagged them using a 'low_count' column.
 
+- **Analyse full-time, full-year workers** With everyone included, women's average pay in 2024 is 71.8% of men's across all 50 jobs together. Part of that difference is from hours and weeks worked, a bigger share of women work part-time (26.8% of women and 17.0% of men) and part-year (21.0% of women and 18.0% of men). The reason we will do this is for fairness - even though the number of overall workers that we are not including is a relatively high percentage, a fair comparison is more important than including every worker.
+
 
 
 ## Challenges and how I overcame them
